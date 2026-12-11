@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# restricted data: never commit
+*.csv
+*.xlsx
+*.mp4
+*.mov
+*.wav
+outputs/
