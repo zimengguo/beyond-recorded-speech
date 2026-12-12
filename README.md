@@ -42,6 +42,6 @@ Step 2 prints the totals in the bottom row of Table 3 (looking 16, writing/revis
 
 ## Notes
 
-- The 7 pilot clips came from an exploratory review of 12 clips and were chosen by hand, so they are not drawn by the code. Together with the 20 drawn clips, and after removing duplicates, the sample was 24 clips; 21 were analyzed in detail (Section 3.1).
+- The 7 pilot clips came from an exploratory review of 12 clips and were chosen by hand, so they are not drawn by the code. The 20 drawn clips and seven pilot clips contained one duplicate. Two additional pilot clips were not included in the final annotation sample, leaving 24 distinct clips; 21 were analyzed in detail (Section 3.1).
 - All video coding was done by the researchers. The code only screens transcripts, aggregates our annotation codes, and converts timestamps. ChatGPT and Claude assisted with writing and cleaning the code, as stated in the paper.
 - A blank in `actions_by_clip.csv` means an action was not mentioned in the annotations, not that it did not occur.
